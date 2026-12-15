@@ -80,6 +80,11 @@ These are descriptive/associational findings, not causal claims. Refer to the no
 - The monthly revenue and revenue concentration calculations are included in the notebook; their numerical outputs were not saved in the uploaded notebook.
 - Potential outliers are flagged for investigation, not automatically removed.
 
-## Author
+## Developed By
+**Janani B**
 
-Add your name, contact details and portfolio links here before publishing.
+Data Science Intern
+
+Nexthikes IT Solutions
+
+Submission Date: 15 December 2026
